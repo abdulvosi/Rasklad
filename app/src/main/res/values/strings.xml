@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Расклад</string>
+    <string name="tab_spend">Мои траты</string>
+    <string name="tab_companies">Общий счёт</string>
+    <string name="back">Назад</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="amount">Сумма, ₽</string>
+    <string name="note">За что (не обязательно)</string>
+    <string name="category">Категория</string>
+    <string name="amount_error">Введи сумму, например 250 или 99,90</string>
+    <string name="today">Сегодня</string>
+    <string name="yesterday">Вчера</string>
+
+    <string name="previous_month">Предыдущий месяц</string>
+    <string name="next_month">Следующий месяц</string>
+    <string name="add_expense">Трата</string>
+    <string name="new_expense">Новая трата</string>
+    <string name="edit_expense">Трата</string>
+    <string name="delete_expense">Удалить эту трату?</string>
+    <string name="by_days">По дням</string>
+    <string name="no_expenses">В этом месяце трат нет. Нажми «Трата» и запиши первую.</string>
+    <string name="spent">потрачено</string>
+    <string name="from_shared">из общего счёта</string>
+    <string name="chart_description">Круговая диаграмма трат по категориям</string>
+    <string name="days_description">Траты по дням месяца</string>
+
+    <string name="no_limit">Лимит на месяц не задан</string>
+    <string name="set_limit">Задать</string>
+    <string name="change_limit">Изменить</string>
+    <string name="limit_title">Лимит на месяц</string>
+    <string name="limit_hint">Сколько можно потратить, ₽</string>
+    <string name="remove_limit">Убрать</string>
+    <string name="limit_left">Осталось %1$s из %2$s</string>
+    <string name="limit_over">Лимит %2$s превышен на %1$s</string>
+    <string name="limit_per_day">Это %s в день до конца месяца</string>
+
+    <string name="add_company">Компания</string>
+    <string name="new_company">Новая компания</string>
+    <string name="company_name">Название: комната, поездка, кафе</string>
+    <string name="company_people">Кто ещё, через запятую</string>
+    <string name="company_name_error">Введи название</string>
+    <string name="company_people_error">Добавь хотя бы одного человека</string>
+    <string name="no_companies">Здесь считаются общие расходы: кто заплатил и кто кому должен. Нажми «Компания» и добавь соседей или друзей.</string>
+    <string name="create">Создать</string>
+    <string name="me">Я</string>
+    <string name="they_owe">Тебе вернут %s</string>
+    <string name="you_owe">С тебя %s</string>
+    <string name="settled">Все в расчёте</string>
+    <string name="you_settled">Ты в расчёте</string>
+
+    <string name="who_owes">Кто кому должен</string>
+    <string name="history">Расходы и возвраты</string>
+    <string name="no_shared">Общих расходов ещё нет. Нажми «Расход» и запиши, кто сколько заплатил.</string>
+    <string name="add_shared">Расход</string>
+    <string name="transfer">%1$s → %2$s</string>
+    <string name="returned">Вернули</string>
+    <string name="confirm_return">%1$s → %2$s, %3$s. Записать возврат?</string>
+    <string name="record">Записать</string>
+    <string name="payment">Возврат</string>
+    <string name="delete_payment">Удалить запись о возврате?</string>
+    <string name="shared_untitled">Общий расход</string>
+    <string name="paid_by">Из кармана: %1$s · делим на %2$d</string>
+    <string name="add_person">Добавить человека</string>
+    <string name="person_name">Имя</string>
+    <string name="add">Добавить</string>
+    <string name="name_taken">Такое имя уже есть</string>
+    <string name="share_text">Отправить расчёт</string>
+    <string name="delete_company">Удалить компанию</string>
+    <string name="delete_company_question">Удалить «%s» и все её расходы? Твои доли тоже исчезнут из личных трат. Вернуть их будет нельзя.</string>
+
+    <string name="new_shared">Общий расход</string>
+    <string name="who_paid">Кто платил</string>
+    <string name="split_between">На кого делим</string>
+    <string name="split_equal">По %s с человека</string>
+    <string name="split_error">Выбери, на кого делим</string>
+    <string name="my_share">Записать мою долю в «Мои траты»</string>
+    <string name="delete_shared">Удалить этот расход?</string>
+</resources>

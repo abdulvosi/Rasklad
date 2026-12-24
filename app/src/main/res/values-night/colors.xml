@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hero">#202A6E</color>
+    <color name="card">#1C202C</color>
+    <color name="primary">#AFC0FF</color>
+    <color name="on_primary">#0F2268</color>
+    <color name="primary_container">#2B3E86</color>
+    <color name="on_primary_container">#DDE3FB</color>
+    <color name="surface">#0E1119</color>
+    <color name="surface_container">#1C202C</color>
+    <color name="on_surface">#E7EAF2</color>
+    <color name="on_surface_variant">#A5ADBF</color>
+    <color name="outline">#434A5B</color>
+    <color name="error">#F2B8B5</color>
+    <color name="good">#7FD3A1</color>
+</resources>
